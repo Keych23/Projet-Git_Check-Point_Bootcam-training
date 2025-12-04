@@ -1,0 +1,82 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. Tous droits réservés.
+
+Installez la dernière version de PowerShell pour de nouvelles fonctionnalités et améliorations ! https://aka.ms/PSWindows
+
+PS C:\Users\7MAKSACOD PC> cd desktop
+PS C:\Users\7MAKSACOD PC\desktop> mkdir learning4_git
+
+
+    Répertoire : C:\Users\7MAKSACOD PC\desktop
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        04/12/2025     15:30                learning4_git
+
+
+PS C:\Users\7MAKSACOD PC\desktop> cd learning4_git
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> echo fichier1 > third.txt
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git init
+Initialized empty Git repository in C:/Users/7MAKSACOD PC/Desktop/learning4_git/.git/
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git add third.txt
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git commit -m "ajout du fichier 1"
+[master (root-commit) 861b7d9] ajout du fichier 1
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 third.txt
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git log
+commit 861b7d95af8c2ccf61cdce73a8bb9c354700c48b (HEAD -> master)
+Author: CHEIKHATDIOP <cheikhatdiop@yahoo.com>
+Date:   Thu Dec 4 15:37:01 2025 +0000
+
+    ajout du fichier 1
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> echo fichier1 > fourth.txt
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git rm third.txt
+rm 'third.txt'
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git add fourth.txt
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git commit -m "ajout du deuxieme fichier"
+[master 24f2151] ajout du deuxieme fichier
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ rename third.txt => fourth.txt (100%)
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git log
+commit 24f215144d89dbc39154dd70a67442ac77f9b547 (HEAD -> master)
+Author: CHEIKHATDIOP <cheikhatdiop@yahoo.com>
+Date:   Thu Dec 4 15:47:12 2025 +0000
+
+    ajout du deuxieme fichier
+
+commit 861b7d95af8c2ccf61cdce73a8bb9c354700c48b
+Author: CHEIKHATDIOP <cheikhatdiop@yahoo.com>
+Date:   Thu Dec 4 15:37:01 2025 +0000
+
+    ajout du fichier 1
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git rm third.txt
+fatal: pathspec 'third.txt' did not match any files
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git add .
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git commit -m "suppression du fichier third.txt"
+On branch master
+nothing to commit, working tree clean
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git log
+commit 24f215144d89dbc39154dd70a67442ac77f9b547 (HEAD -> master)
+Author: CHEIKHATDIOP <cheikhatdiop@yahoo.com>
+Date:   Thu Dec 4 15:47:12 2025 +0000
+
+    ajout du deuxieme fichier
+
+commit 861b7d95af8c2ccf61cdce73a8bb9c354700c48b
+Author: CHEIKHATDIOP <cheikhatdiop@yahoo.com>
+Date:   Thu Dec 4 15:37:01 2025 +0000
+
+    ajout du fichier 1
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git config --global core.page "cat"
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git config --global --list
+user.cheikh=AT
+user.name=CHEIKHATDIOP
+user.email=cheikhatdiop@yahoo.com
+core.autocrlf=true
+core.safecrlf=true
+core.page=cat
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git init
+Reinitialized existing Git repository in C:/Users/7MAKSACOD PC/Desktop/learning4_git/.git/
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git remote add origin https://github.com/Keych23/Projet-Git_Check-Point_Bootcam-training.git
+PS C:\Users\7MAKSACOD PC\desktop\learning4_git> git push -u origin master
